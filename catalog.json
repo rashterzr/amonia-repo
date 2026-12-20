@@ -1,0 +1,20 @@
+{
+  "storeVersion": 1,
+  "apps": [
+    {
+      "id": "com.ejemplo.calculadora",
+      "name": "Calc 4",
+      "seller": "Rashterzr",
+      "version": "1.0",
+      "build": 1,
+      "genre": "Utilities",
+      "size": "1.2 MB",
+      "ageRating": "4+",
+      "icon": "https://tu-usuario.github.io/amonia-repo/icons/calc4.png",
+      "downloadUrl": "https://tu-usuario.github.io/amonia-repo/sapps/Calc4.sapp",
+      "description": "Una calculadora clásica estilo iOS 4.",
+      "whatsNew": "Lanzamiento inicial.",
+      "featured": true
+    }
+  ]
+}
